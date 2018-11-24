@@ -1,0 +1,1 @@
+Horoscope (c) 2018 [Clyde D'Souza](https://clydedsouza.net)
