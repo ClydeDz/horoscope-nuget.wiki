@@ -3,10 +3,11 @@ A .NET library for Zodiac signs. Get details on each Zodiac sign, pass a date an
 
 [Download package on NuGet](https://www.nuget.org/packages/Horoscope/)
 
-
 ## Release notes
+### 0.0.2
+Includes basic functionality to get Zodiac signs.
 ### 0.0.1
-Includes basic functionality to get Zodiac signs. Beta release.
+Beta release.
 
 ## Credits
 (c) 2018 [Clyde D'Souza](https://clydedsouza.net)   
