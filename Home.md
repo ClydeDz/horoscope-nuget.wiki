@@ -1,6 +1,6 @@
 # Horoscope NuGet
 
-A .NET library for Zodiac signs. Get details on each Zodiac sign, pass a date and know which Zodiac sign it falls in or get a list of all Zodiac signs. Currently in beta.[Download package on NuGet](https://www.nuget.org/packages/Horoscope/)
+A .NET library for Zodiac signs. Get details on each Zodiac sign, pass a date and know which Zodiac sign it falls in or get a list of all Zodiac signs. Currently in beta. [Download package on NuGet](https://www.nuget.org/packages/Horoscope/)
    
 [![NuGet](https://img.shields.io/nuget/v/Horoscope.svg)](https://www.nuget.org/packages/Horoscope/)
   
