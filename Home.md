@@ -1,6 +1,6 @@
 # Horoscope NuGet
 
-A .NET library for Zodiac signs. Get details on each Zodiac sign, pass a date and know which Zodiac sign it falls in or get a list of all Zodiac signs. [Download package on NuGet](https://www.nuget.org/packages/Horoscope/).
+A .NET library for zodiac signs. Get details on each zodiac sign, pass a date and know which zodiac sign it falls in or get a list of all zodiac signs. Now includes Chinese zodiac signs and elements! [Download package on NuGet](https://www.nuget.org/packages/Horoscope/).
    
 [![NuGet](https://img.shields.io/nuget/v/Horoscope.svg)](https://www.nuget.org/packages/Horoscope/)
   
@@ -27,9 +27,11 @@ var zodiacSign = Zodiac.GetZodiacSignForDate(new DateTime(1950, 2, 12));
    
     
 ## Release notes
-### 0.0.2
+#### v0.0.3  
+Now includes Chinese zodiac signs, fixed elements (i.e., wood, fire, earth, metal, water) and yin yang associated with each Chinese zodiac sign. 
+#### v0.0.2
 Includes basic functionality to get Zodiac signs.
-### 0.0.1
+#### v0.0.1
 Beta release.
 
 ## Credits
