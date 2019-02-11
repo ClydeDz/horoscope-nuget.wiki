@@ -32,6 +32,10 @@ var zodiacSign = Zodiac.GetZodiacSignForDate(new DateTime(1950, 2, 12));
    
     
 ## Release notes
+#### v0.0.5-alpha  
+Bumped version to 0.0.5-alpha with minor refactoring to the solution to support CI/CD.
+#### v0.0.4 
+*Does not exist.*
 #### v0.0.3  
 Now includes Chinese zodiac signs, fixed elements (i.e., wood, fire, earth, metal, water) and yin yang associated with each Chinese zodiac sign. 
 #### v0.0.2
